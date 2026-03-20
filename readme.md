@@ -2,6 +2,12 @@
 
 一个基于 React + Express + Vite 的 GitHub 热门项目采集与展示工具。
 
+---
+！！！注意python_version文件夹，这是纯python核心功能实现，最初的核心程序，GitHub Trending Collector是在此基础上实现的！！！
+Puppeteer 对标 DrissionPage：在 server.ts 中负责“打开 GitHub Trending 动态页面”和“处理 JS 动态加载”。能像真实浏览器一样运行，完美解决 GitHub 的动态渲染问题。
+Axios 对标 requests/httpx：在 server.ts 中负责“直接调用 GitHub 官方 RESTful API”。支持异步高并发拉取，能够秒级获取 Star、Fork、作者等增强信息。
+---
+
 前端提供可视化筛选、搜索与排序，后端通过网页解析 + GitHub API 二次补全的方式抓取数据并持久化到本地 JSON。
 
 ## 功能特性
