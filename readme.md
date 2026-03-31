@@ -95,6 +95,7 @@ $env:GITHUB_TOKEN="your_token"
 # macOS / Linux
 export GITHUB_TOKEN="your_token"
 ```
+![Uploading image.png…]()
 
 3. 启动开发环境
 
