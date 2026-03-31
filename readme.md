@@ -107,7 +107,6 @@ npm run dev
 
 - http://localhost:3000
 
-![image-20260320215149346](readme.assets/image-20260320215149346.png)
 
 ## 可用脚本
 
